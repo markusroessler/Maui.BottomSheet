@@ -57,7 +57,7 @@ public partial class ShowCasePage : ContentPage
 #endif
     }
 
-    private async void OpenShowCasePage(object sender, EventArgs e)
+    private async void OpenEmptyPage(object sender, EventArgs e)
     {
         await Navigation.PushAsync(new EmptyPage());
         // await Shell.Current.GoToAsync(nameof(EmptyPage));
