@@ -1,0 +1,55 @@
+<Solution>
+  <Folder Name="/.github/">
+    <File Path="../.github/platform_identification_config.json" />
+    <File Path="../.github/pull_request_template.md" />
+  </Folder>
+  <Folder Name="/.github/IssueTemplate/">
+    <File Path="../.github/ISSUE_TEMPLATE/bug_report.yml" />
+    <File Path="../.github/ISSUE_TEMPLATE/config.yml" />
+    <File Path="../.github/ISSUE_TEMPLATE/feature_request.md" />
+  </Folder>
+  <Folder Name="/.github/Workflows/">
+    <File Path="../.github/workflows/ci.yml" />
+    <File Path="../.github/workflows/issue_platform_identification.yml" />
+    <File Path="../.github/workflows/pr_platform_identification.yml" />
+    <File Path="../.github/workflows/release.yml" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="../sample/Plugin.Maui.BottomSheet.Sample/Plugin.Maui.BottomSheet.Sample/Plugin.Maui.BottomSheet.Sample.csproj">
+      <Deploy />
+    </Project>
+    <Project Path="../sample/TaskManager/TaskManager/TaskManager.csproj">
+      <Deploy Solution="Debug|*" />
+    </Project>
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="../.editorconfig" />
+    <File Path="../.gitignore" />
+    <File Path="../Directory.Build.props" />
+    <File Path="../Directory.Packages.props" />
+    <File Path="../global.json" />
+    <File Path="../nuget.config" />
+    <File Path="../README.md" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/UI/" />
+  <!-- <Folder Name="/tests/UI/Maui/">
+    <Project Path="../tests/UI/MAUI/Plugin.BottomSheet.Tests.Maui.Ui.Android/Plugin.BottomSheet.Tests.Maui.Ui.Android.csproj" />
+    <Project Path="../tests/UI/MAUI/Plugin.BottomSheet.Tests.Maui.Ui.Application/Plugin.BottomSheet.Tests.Maui.Ui.Application.csproj">
+      <Deploy Solution="Debug|*" />
+    </Project>
+    <Project Path="../tests/UI/MAUI/Plugin.BottomSheet.Tests.Maui.Ui.iOS/Plugin.BottomSheet.Tests.Maui.Ui.iOS.csproj" />
+  </Folder> -->
+  <Folder Name="/tests/Unit/" />
+  <Folder Name="/tests/Unit/Maui/">
+    <!-- <Project Path="../tests/Unit/MAUI/Plugin.BottomSheet.Tests.Maui.Unit.Application/Plugin.BottomSheet.Tests.Maui.Unit.Application.csproj">
+      <Deploy Solution="Debug|*" />
+    </Project> -->
+    <!-- <Project Path="../tests/Unit/MAUI/Plugin.BottomSheet.Tests.Maui.Unit/Plugin.BottomSheet.Tests.Maui.Unit.csproj" /> -->
+  </Folder>
+  <Project Path="../src/Plugin.BottomSheet.Android/Plugin.BottomSheet.Android.csproj" />
+  <!-- <Project Path="../src/Plugin.BottomSheet.iOSMacCatalyst/Plugin.BottomSheet.iOSMacCatalyst.csproj" /> -->
+  <!-- <Project Path="../src/Plugin.BottomSheet.Windows/Plugin.BottomSheet.Windows.csproj" /> -->
+  <Project Path="../src/Plugin.BottomSheet/Plugin.BottomSheet.csproj" />
+  <Project Path="../src/Plugin.Maui.BottomSheet/Plugin.Maui.BottomSheet.csproj" />
+</Solution>

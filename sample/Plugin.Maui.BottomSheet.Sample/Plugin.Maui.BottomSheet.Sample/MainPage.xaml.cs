@@ -11,7 +11,8 @@ public partial class MainPage : ContentPage
 
     private async void OpenShowCasePage(object sender, EventArgs e)
     {
-        await Shell.Current.GoToAsync(nameof(ShowCasePage));
+        await Navigation.PushAsync(IPlatformApplication.Current.Services.GetRequiredService<ShowCasePage>());
+        // await Shell.Current.GoToAsync(nameof(ShowCasePage));
     }
 
     private async void OpenShellPage(object sender, EventArgs e)
