@@ -1,0 +1,5 @@
+﻿<Project>
+    <PropertyGroup>
+        <TargetFrameworks>$(NETVersion)</TargetFrameworks>
+    </PropertyGroup>
+</Project>
